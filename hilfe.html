@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Syllexis · Hilfe</title>
+<style>
+  :root {
+    --bg: #F2F2F7;
+    --surface: #FFFFFF;
+    --text: #1C1C1E;
+    --muted: #6C6C70;
+    --accent: #0A6CFF;
+    --border: rgba(60, 60, 67, 0.12);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0F0F12;
+      --surface: #1B1B20;
+      --text: #F2F2F5;
+      --muted: #A0A0AA;
+      --accent: #3B8AFF;
+      --border: rgba(255, 255, 255, 0.09);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 20px 80px;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 680px; margin: 0 auto; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 40px; }
+  .mark {
+    width: 56px; height: 56px; border-radius: 14px;
+    background: var(--accent); color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 34px;
+  }
+  h1 { margin: 0; font-size: 32px; letter-spacing: -0.6px; }
+  h2 { margin: 40px 0 12px; font-size: 20px; letter-spacing: -0.2px; }
+  p { margin: 0 0 14px; }
+  .lede { color: var(--muted); font-size: 18px; margin-bottom: 32px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 16px; padding: 20px 22px; margin: 0 0 16px;
+  }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 0; color: var(--muted); }
+  a { color: var(--accent); }
+  footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="mark">S</div>
+    <h1>Syllexis</h1>
+  </header>
+
+  <p class="lede">
+    Deutsches Wörterbuch mit Karteikarten-Training. Alles liegt auf dem Gerät:
+    kein Konto, keine Anmeldung, keine Datenübertragung.
+  </p>
+
+  <h2>Kontakt</h2>
+  <p>
+    Fragen, Fehler oder ein Wort, das falsch steht?
+    Schreib an <a href="mailto:serden.eranil@icloud.com">serden.eranil@icloud.com</a>.
+    Bei einem Fehler im Wörterbuch hilft das betroffene Wort und was daran
+    nicht stimmt.
+  </p>
+
+  <h2>Häufige Fragen</h2>
+
+  <div class="card">
+    <h3>Wie bewerte ich eine Karte?</h3>
+    <p>
+      Durch Wischen. Nach rechts, wenn du das Wort wusstest, nach links, wenn
+      nicht. Wie weit du dabei nach oben oder unten ziehst, bestimmt die
+      Stärke. Während der Geste steht neben dem Regler, wann die Karte
+      zurückkommt.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Warum kommt dasselbe Wort nach wenigen Minuten wieder?</h3>
+    <p>
+      Neue und zurückgestufte Karten laufen zuerst in kurzen Schritten, bis sie
+      zweimal saßen. Erst danach wachsen die Abstände auf Tage und Wochen.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Wo finde ich fertige Stapel?</h3>
+    <p>
+      Unter Stapel, dann „Stapel entdecken“. Acht Niveaustufen von A1.1 bis
+      B2.2 und acht Themenstapel sind bereits in der App enthalten.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Kann ich Anki-Karten importieren?</h3>
+    <p>
+      Ja, über einen Stapel und „Importieren“. Pakete aus sehr neuen
+      Anki-Versionen verwenden ein komprimiertes Format, das die App nicht
+      lesen kann. In Anki lässt sich das beim Export abschalten, indem die
+      Option für ältere Anki-Versionen gewählt wird.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Gehen meine Daten verloren, wenn ich die App lösche?</h3>
+    <p>
+      Ja. Alles liegt nur auf dem Gerät, es gibt keine Kopie auf einem Server.
+      Eigene Stapel lassen sich vorher als .apkg-Datei sichern.
+    </p>
+  </div>
+
+  <h2>Datenschutz und Impressum</h2>
+  <p>
+    Die App erhebt nichts. Die vollständige Erklärung und das Impressum stehen
+    unter <a href="./">Datenschutz &amp; Impressum</a>.
+  </p>
+
+  <h2>Quellen</h2>
+  <p>
+    Die Wörterbuchdaten stammen aus dem deutschen
+    <a href="https://de.wiktionary.org">Wiktionary</a> und stehen unter
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a>.
+  </p>
+
+  <footer>Syllexis 1.2.0</footer>
+</main>
+</body>
+</html>
