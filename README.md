@@ -1,6 +1,8 @@
-# Datenschutzerklaerung & Impressum - Syllexis
+# Datenschutzerklaerung & Impressum - Lernkartei
 
-Stand: 06.03.2026
+Lernkartei hiess bis Version 1.2 Syllexis.
+
+Stand: 22.12.2026
 
 ## Impressum
 
@@ -28,15 +30,19 @@ Kontakt fuer Datenschutzanfragen: serden.eranil@icloud.com
 
 ### 2. Welche Daten die App verarbeitet
 
-Syllexis verarbeitet deine Lerndaten ueberwiegend lokal auf deinem Geraet. Dazu gehoeren insbesondere selbst angelegte Decks, hinzugefuegte Woerter, Lernfortschritt, Trainingseinheiten, Tagesstatistiken und App-Einstellungen.
+Lernkartei verarbeitet deine Lerndaten ueberwiegend lokal auf deinem Geraet. Dazu gehoeren insbesondere selbst angelegte Decks, hinzugefuegte Woerter, Lernfortschritt, Trainingseinheiten, Tagesstatistiken und App-Einstellungen.
 
 Wenn du eine Anki-Datei importierst oder ein Deck exportierst, verarbeitet die App nur die von dir ausgewaehlten Dateien lokal auf deinem Geraet. Exportierte Dateien werden nur gespeichert oder geteilt, wenn du das selbst ausloest.
 
-Die App greift nicht von sich aus auf Kontakte, Standort, Kamera oder Mikrofon zu.
+Die App greift nicht auf Kontakte, Standort oder Kamera zu.
+
+Das Mikrofon nutzt die App nur in der Uebung "Sprechen" und nur, waehrend du dort eine Aufnahme startest. Die Aufnahme bleibt auf deinem Geraet, wird dort von der Spracherkennung des Geraets ausgewertet und geloescht, wenn du die Uebung verlaesst. Sie wird weder an den Anbieter noch an Dritte uebermittelt.
+
+Wenn du die automatische Sicherung einschaltest, legt die App eine Kopie deiner Lerndaten an dem Ort ab, den du selbst auswaehlst. Liegt er bei einem Cloud-Anbieter, gelten dessen Datenschutzbestimmungen. Du kannst die Sicherung jederzeit in den Einstellungen ausschalten.
 
 ### 3. Keine eigenen Nutzerkonten, keine Werbung, kein Tracking
 
-Der Anbieter betreibt fuer diese App derzeit keine eigenen Nutzerkonten, keine Cloud-Synchronisation, keine Werbung und kein eigenes Tracking. Die in der App gespeicherten Lern- und Einstellungsdaten werden nicht an den Anbieter uebermittelt.
+Der Anbieter betreibt fuer diese App derzeit keine eigenen Nutzerkonten, keine eigene Cloud-Synchronisation, keine Werbung und kein eigenes Tracking. Die in der App gespeicherten Lern- und Einstellungsdaten werden nicht an den Anbieter uebermittelt.
 
 ### 4. Plattformen und externe Dienste
 
@@ -50,7 +56,7 @@ Soweit ueberhaupt personenbezogene Daten verarbeitet werden, erfolgt dies zur Be
 
 ### 6. Datensicherheit
 
-Die App speichert Lern- und Einstellungsdaten lokal auf deinem Geraet. Es werden keine vom Anbieter betriebenen Server fuer diese Daten verwendet. Zugriffe auf Dateien erfolgen nur, wenn du den Import, Export oder das Teilen selbst ausloest. Der Schutz deiner Daten richtet sich im Uebrigen auch nach den Sicherheitsmechanismen deines Betriebssystems und der von dir genutzten Dienste.
+Die App speichert Lern- und Einstellungsdaten lokal auf deinem Geraet. Es werden keine vom Anbieter betriebenen Server fuer diese Daten verwendet. Zugriffe auf Dateien erfolgen nur, wenn du den Import, Export oder das Teilen selbst ausloest oder die automatische Sicherung eingeschaltet hast. Der Schutz deiner Daten richtet sich im Uebrigen auch nach den Sicherheitsmechanismen deines Betriebssystems und der von dir genutzten Dienste.
 
 ### 7. Kontaktaufnahme per E-Mail
 
